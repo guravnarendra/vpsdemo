@@ -1,3 +1,4 @@
+
 {
   "name": "vpsdemo",
   "runArgs": [
@@ -7,5 +8,8 @@
     "ghcr.io/tailscale/codespace/tailscale": {
       "version": "latest"
     }
+  },
+  "containerEnv": {
+    "TS_AUTH_KEY": "${localEnv:TS_AUTH_KEY}"
   }
 }
